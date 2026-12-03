@@ -7,10 +7,10 @@
     "dev": "vp dev",
     "build": "tsc -b && vp build",
     "preview": "vp preview",
-    "format": "oxfmt",
-    "check": "oxfmt && oxlint --fix",
+    "format": "vp fmt",
+    "check": "vp fmt && vp lint --fix",
     "prepare": "vp config",
-    "lint": "oxlint",
+    "lint": "vp lint",
     "lint-tsc": "tsc --noEmit"
   },
   "dependencies": {
