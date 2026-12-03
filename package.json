@@ -7,9 +7,11 @@
     "dev": "vp dev",
     "build": "tsc -b && vp build",
     "preview": "vp preview",
-    "format": "vp fmt",
-    "check": "vp lint . && vp fmt",
-    "prepare": "vp config"
+    "format": "oxfmt",
+    "check": "oxfmt && oxlint --fix",
+    "prepare": "vp config",
+    "lint": "oxlint",
+    "lint-tsc": "tsc --noEmit"
   },
   "dependencies": {
     "immer": "^11.2.10",
